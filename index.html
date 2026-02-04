@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Rocket League Page</title>
+        <link rel="stylesheet" href="css/bootstrap.css"/>
+        <link rel="stylesheet" href="css/estilos.css"/>
+    </head>
+    <body>
+
+    <header>
+        <div class="container-fluid fondo-cabezal"> <!-- En caso de ocupar 100% el color del fondo -->
+            <div class="container">
+                <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center w-100"> <!-- Aqui hacemos los ajustes del aling items (eje vertical) y el justufy content (eje horizontal) -->
+                    <figure>
+                        <img class="logo-rocket" src="/img/logo.svg" alt="logo">
+                    </figure>
+                    <nav class=""> <!-- Aqui se especifica cuanto debera ocupar el contenedor nav -->
+                        <ul class="row list-unstyled">
+                            <li class="col-md-4 btn py-1 my-md-0"><a href="#autos" class="btn btn-nav">Autos</a></li>
+                            <li class="col-md-4 btn py-1 my-md-0"><a href="#estadios" class="btn btn-nav">Estadios</a></li>
+                            <li class="col-md-4 btn py-1 my-md-0"><a href="#club" class="btn btn-nav">Unete al club</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+
+    <section>
+        <!-- HERO IMAGE -->
+        <div class="container-fluid hero-image">
+            <div class="row align-items-sm-start align-items-md-center justify-content-center h-100">
+                <div class="col-12 py-5">
+                    <h1 class="text-center">¡Esto es Rocket League!</h1>
+                    <p class="text-center">¡Te damos la bienvenida a este potente híbrido entre fútbol estilo arcade y caos vehicular!</p>
+                    <p class="text-center">¡Personaliza tu coche, entra a la cancha y compite en uno de los juegos deportivos más aclamados por la crítica!</p>
+                    <p class="text-center"><a class="btn btn-submit" href="#club">Unete al club</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="container-fluid fondo-autos">
+        <!-- AUTOS -->
+        <div class="container " id="autos">
+            <div class="py-5">
+                <h3 class="text-center">Conoce los autos más usados</h3>
+                <p class="text-center">Cada vehículo tiene características únicas. <strong>Elige el que mejor se adapte a tu estilo de juego.</strong></p>
+            </div>
+            <div class="row justify-content-center">
+                <article class="col-sm-12 col-md-6 col-lg-4">
+                    <figure class="figure figure-img">
+                        <img class="img-fluid text-center" src="/img/octane.jpg" alt="octane">
+                    </figure>
+                    <h3>Octane</h3>
+                    <ul>
+                        <li>Balanceado</li>
+                        <li>El original</li>
+                        <li>Muchas opciones de personalización</li>
+                    </ul>
+                </article>
+
+                <article class="col-sm-12 col-md-6 col-lg-4">
+                    <figure class="figure figure-img">
+                        <img class="img-fluid text-center" src="/img/fennec.jpg" alt="fennec">
+                    </figure>
+                    <h3>Fennec</h3>
+                    <ul>
+                        <li>Balanceado</li>
+                        <li>El preferido de muchos</li>
+                    </ul>
+                </article>
+
+                <article class="col-sm-12 col-md-6 col-lg-4">
+                    <figure class="figure figure-img" id="imagen_centrada">
+                        <img class="img-fluid  text-center" src="/img/dominus.jpg" alt="dominus">
+                    </figure>
+                    <h3>Dominus</h3>
+                    <ul>
+                        <li>Flicks potentes</li>
+                        <li>Altura reducida</li>
+                    </ul>
+                </article>
+            </div>
+
+    </section>
+
+
+    <!-- ESTADIOS -->
+    <section class="container fondo-estadios" id="estadios">
+            <div class="py-5">
+                <h3 class="text-center texto-estadios">Los estadios</h3>
+                <p class="text-center texto-estadios">Cada estadio tiene un ambiente único. Desde partidos en estadios futuristas hasta bajo el agua!</p>      
+            </div>
+                <div class="row">
+                    <article class="col-sm-12 col-md-6 col-lg-6">
+                        <figure>
+                            <img src="/img/DFH.webp" alt="DHF">
+                        </figure>
+                        <h3 class="estadio text-center">DFH Stadium</h3>
+                    </article>
+
+                    <article class="col-sm-12 col-md-6 col-lg-6">
+                        <figure>
+                            <img src="/img/mannfield.webp" alt="mannfield">
+                        </figure>
+                        <h3 class="estadio text-center">Mannfield</h3>
+                    </article>
+
+                    <article class="col-sm-12 col-md-6 col-lg-4">
+                        <figure>
+                            <img src="/img/champions-field.webp" alt="champions-field">
+                        </figure>
+                        <h3 class="estadio text-center">Champions Field</h3>
+                    </article>
+                    
+                    <article class="col-sm-12 col-md-6 col-lg-4">
+                        <figure>
+                            <img src="/img/neo-tokyo.webp" alt="neo-tokyo">
+                        </figure>
+                        <h3 class="estadio text-center">Neo Tokyo</h3>
+                    </article>
+                    <article class="d-none d-lg-block col-lg-4">
+                        <figure>
+                            <img src="/img/utopia-coliseum.webp" alt="utopia-coliseum">
+                        </figure>
+                        <h3 class="estadio text-center">Utopia Coliseum</h3>
+                    </article>
+                </div>
+    </section>
+
+
+    <!-- CLUB -->
+    <section>
+
+        <div class="container py-5" id="club">
+
+            <div class="row justifjustify-content-md-between align-items-center">
+
+
+                    <img class="img img-fluid col-sm-12 col-md-6 col-lg-4" src="/img/jugada.gif" alt="jugada">
+
+                <form class="col-sm-12 col-md-6 col-sm-7 " action="#">
+                    <h3 class="texto-estadios">Unete al club</h3>
+                    <p class="texto-estadios">Completa el formulario para recibir novedades y ofertas exclusivas.</p>
+                    <label class="form-label" for="email">Email</label>
+                    <input class="form-control form-control-sm mb-3"
+                        type="email"
+                        id="email"
+                        required>
+                    <label class="form-label texto-estadios" for="select">Plataforma</label>
+                        <select class="form-select" required>
+                            <option>Selecciona una plataforma</option>
+                            <option>PC</option>
+                            <option>Playstation</option>
+                            <option>Xbox</option>
+                            <option>Nintendo Switch</option>
+                        </select>
+                        <input class="btn btn-submit my-4" type="submit"
+                        value="Enviar"
+                        id>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="mt-5 p-1 bg-dark text-white text-center">
+        <p>Wow! - Alan Placeres- 2025</p>
+    </footer>
+    </body>
+</html>

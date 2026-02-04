@@ -1,0 +1,90 @@
+@font-face {
+    font-family: "Outfit";
+    src: url(../fonts/Outfit.ttf);
+}
+
+:root {
+    --naranja: #faa41a;
+    --negro: #0e0e18;
+}
+
+
+body {
+    font-family: "Outfit";
+}
+
+img {
+    max-width: 100%;
+    border-radius: 1rem;
+}
+
+/* section {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+} */
+
+h1 {
+    font-size: 3.25rem;
+    color: var(--naranja);
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+p, h3, ul li {
+    color: white;
+}
+
+.logo-rocket {
+    border-radius: 0px !important;
+}
+
+.hero-image {
+  background-image: url("/img/portada.png"); /* The image used */
+  max-width: 100%;
+  height: 700px; /* You must set a specified height */
+  background-position: center; /* Center the image */
+  background-repeat: no-repeat; /* Do not repeat the image */
+  background-size: cover; /* Resize the background image to cover the entire container */
+}
+
+
+.fondo-cabezal {
+    background-color: var(--negro);
+}
+
+
+.fondo-autos {
+    background-color: var(--negro);
+}
+
+.fondo-estadios {
+    background-image: url(/img/hexagons.svg);
+}
+
+.texto-estadios {
+    color: var(--negro);
+}
+
+.estadio {
+    background-color: var(--negro);
+    color: white;
+    border-radius: 1rem;
+}
+
+.btn-submit {
+    background-color: var(--naranja);
+    color: var(--negro);
+    border-radius: 1rem;
+}
+
+.btn-nav {
+    color: white;
+}
+
+.btn-nav:hover , .btn-submit:hover {
+    background-color: white;
+    color: var(--naranja);
+    border-color: var(--naranja);
+}
